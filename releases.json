@@ -1,0 +1,54 @@
+{
+ "latest": "ppe-nss-20261115T074123Z-43691041091",
+ "releases": [
+  {
+   "tag": "ppe-nss-20261115T074123Z-43691041091",
+   "time": 1794740887,
+   "groups": [
+    "ipq807x-6m-kernel"
+   ]
+  },
+  {
+   "tag": "ppe-nss-20261110T224815Z-42917841945",
+   "time": 1794355250,
+   "groups": [
+    "ipq807x-6m-kernel"
+   ]
+  },
+  {
+   "tag": "ppe-nss-20261110T162939Z-42855023726",
+   "time": 1794344644,
+   "groups": [
+    "ipq807x-6m-kernel"
+   ]
+  }
+ ],
+ "flavours": {
+  "ppe-nss": {
+   "latest": "ppe-nss-20261115T074123Z-43691041091",
+   "releases": [
+    {
+     "tag": "ppe-nss-20261115T074123Z-43691041091",
+     "time": 1794740887,
+     "groups": [
+      "ipq807x-6m-kernel"
+     ]
+    },
+    {
+     "tag": "ppe-nss-20261110T224815Z-42917841945",
+     "time": 1794355250,
+     "groups": [
+      "ipq807x-6m-kernel"
+     ]
+    },
+    {
+     "tag": "ppe-nss-20261110T162939Z-42855023726",
+     "time": 1794344644,
+     "groups": [
+      "ipq807x-6m-kernel"
+     ]
+    }
+   ]
+  }
+ }
+}
